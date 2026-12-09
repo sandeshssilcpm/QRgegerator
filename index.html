@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create and download QR codes from website URLs for free.">
+  <title>Quick QR | QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="brand">
+      <span class="brand-icon" aria-hidden="true">▦</span>
+      <span>Quick QR</span>
+    </header>
+
+    <section class="intro">
+      <h1>QR Code Generator</h1>
+      <p>Enter a website URL and create a QR code in seconds. Scan it with a phone to open the link.</p>
+    </section>
+
+    <form id="qr-form" novalidate>
+      <label for="url">Website URL</label>
+      <div class="input-row">
+        <input id="url" type="text" inputmode="url" autocomplete="url"
+               placeholder="https://example.com" aria-describedby="error" required>
+        <button class="button button-primary" type="submit">Generate QR</button>
+      </div>
+      <p class="error" id="error" role="alert"></p>
+    </form>
+
+    <section class="result" id="result" aria-live="polite" hidden>
+      <div id="qrcode" class="qr-output"></div>
+      <p id="shown-url" class="shown-url"></p>
+      <div class="actions">
+        <button class="button button-primary" id="download" type="button">Download PNG</button>
+        <button class="button button-secondary" id="copy" type="button">Copy URL</button>
+      </div>
+    </section>
+
+    <p class="hint">Tip: Enter the full website address. If you leave out https://, it will be added automatically.</p>
+    <footer>Free QR code generator · No account needed</footer>
+  </main>
+</body>
+</html>

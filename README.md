@@ -1,2 +1,1 @@
-# MEAL
-This folder contains MEAL tools.
+QR Code Generator

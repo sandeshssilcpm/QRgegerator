@@ -1,37 +1,13 @@
-# Quick QR – QR Code Generator
+# GWT Nepal – Transport Booking & Management System
 
-A simple, responsive QR code generator built with HTML, CSS and JavaScript.
+Excel 365 workbook with a management dashboard (KPI cards, bar/column charts, **pie charts and line graph of driver & vehicle use by number of days**, Completed-vs-Approved status split) (Excel Desktop + Excel Online) with Office Scripts and a Power Automate approval flow.
 
-## Features
+- `workbook/` – ready-to-use `.xlsx` (form, records, driver & vehicle summaries, dashboard, setup)
+- `office_scripts/` – paste into Excel ▸ Automate ▸ New script
+- `docs/SETUP_AND_POWER_AUTOMATE.md` – setup, business rules, flow design, verification
+- `tools/` – Python generator for the workbook (`python tools/build.py out.xlsx`)
+- `tests/` – independent pandas cross-checks (run from `tools/` folder: `cp ../tests/*.py . && python test.py`)
 
-- Generate QR codes from website URLs.
-- Automatically adds `https://` when it is missing.
-- Download QR codes as PNG files.
-- Copy the entered website URL.
-- Responsive design for desktop and mobile.
-- No server or build tools required.
+Requires: Python 3.10+, `openpyxl`, `pandas`, LibreOffice (tests only).
 
-## Run locally
-
-1. Download or clone this repository.
-2. Open `index.html` in a web browser.
-3. Enter a website URL and select **Generate QR**.
-
-An internet connection is required to load the QRCode.js library from its CDN.
-
-## Publish with GitHub Pages
-
-1. Create a new repository on GitHub.
-2. Upload `index.html`, `style.css` and `script.js` to the repository's root folder.
-3. Open the repository's **Settings**.
-4. Select **Pages** from the sidebar.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select the `main` branch and `/ (root)` folder, then save.
-7. After GitHub Pages finishes publishing, use the URL shown in the Pages settings.
-
-## Technology
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- [QRCode.js](https://github.com/davidshimjs/qrcodejs)
+> Default sheet password is `GWT@2026` – change it before real use. Sample data is fictional; keep the repo **private** if you add real records.
